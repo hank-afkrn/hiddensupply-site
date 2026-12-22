@@ -1,0 +1,88 @@
+@font-face{font-family:'Comic Neue';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/cringe/comic-neue-400.ttf') format('truetype')}
+@font-face{font-family:'Comic Neue';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/cringe/comic-neue-700.ttf') format('truetype')}
+
+#hs-cringe-max{container-type:inline-size;--cr-depth:5px;--cr-yellow:#ffe600;font-family:'Comic Sans MS','Comic Neue',Chalkboard,cursive;color:#fff;background-color:#160526;background-image:radial-gradient(circle at 15px 21px,#ffef75 1px,transparent 1.5px),radial-gradient(circle at 43px 55px,#ca72ff 1px,transparent 1.5px);background-size:83px 79px,109px 103px;border:7px ridge #b7b7b7;position:relative;isolation:isolate;scroll-behavior:smooth}
+#hs-cringe-max *{box-sizing:border-box}
+#hs-cringe-max .cr-window-bar{display:flex;justify-content:space-between;gap:10px;background:linear-gradient(90deg,#110184,#3776df);padding:7px 10px;color:#fff;font:bold 12px/1.3 Arial,sans-serif}
+#hs-cringe-max .cr-header{background:#050505;padding:20px 4%;display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:5px ridge #a2a2a2}
+#hs-cringe-max .cr-header img{width:29%;height:auto;min-width:190px}
+#hs-cringe-max .cr-stamp{font:900 11px/1.2 'Comic Sans MS','Comic Neue',cursive;text-align:center;background:linear-gradient(#fff,#a9a9a9);color:#111;border:4px outset #ddd;transform:rotate(8deg);padding:6px 12px;box-shadow:3px 3px #ff00d4}
+#hs-cringe-max .cr-nav{background:#ffe600;display:flex;justify-content:center;gap:25px;align-items:center;padding:10px 16px;flex-wrap:wrap}
+#hs-cringe-max .cr-nav a,#hs-cringe-max .cr-nav button{font:700 13px/1.3 'Comic Sans MS','Comic Neue',cursive;color:#1900d0;text-decoration:underline;min-height:36px;display:flex;align-items:center;background:transparent;border:0;padding:0}
+#hs-cringe-max .cr-welcome{text-align:center;color:#4affc3;font-size:clamp(11px,1.6cqw,18px);padding:16px 14px 0;text-shadow:2px 2px #9200d3}
+#hs-cringe-max .cr-main{padding:0 4% 20px}
+#hs-cringe-max .cr-hero{display:grid;grid-template-columns:64% 32%;gap:4%;position:relative;align-items:center;padding:20px 0 32px;min-height:370px}
+#hs-cringe-max .cr-location{font-size:11px;margin:0 0 18px;color:#ffa8fb}
+#hs-cringe-max h1{font:700 7.8cqw/.98 'Comic Sans MS','Comic Neue',Chalkboard,cursive;letter-spacing:-.06em;margin:0;color:#ffe600;-webkit-text-stroke:1px #ff0bbf;text-shadow:var(--cr-depth) var(--cr-depth) #ec05ab,calc(var(--cr-depth)*2) calc(var(--cr-depth)*2) #1700ff;transform:rotate(-3deg);transform-origin:left center}
+#hs-cringe-max h1 em{font-style:italic;display:inline-block;font-size:1.13em;color:#45ffb0;-webkit-text-stroke:1.2px #0042fa;text-shadow:var(--cr-depth) var(--cr-depth) #ec05ab,calc(var(--cr-depth)*2) calc(var(--cr-depth)*2) #ffe600,calc(var(--cr-depth)*3) calc(var(--cr-depth)*3) #1300ff;white-space:nowrap}
+#hs-cringe-max .cr-rawr{font-size:clamp(16px,2.1cqw,25px);color:#ffb5f3;transform:rotate(-4deg);margin:32px 0 0;text-decoration:underline wavy #35ffba;text-underline-offset:6px}
+#hs-cringe-max .cr-sidebar{text-align:center}
+#hs-cringe-max .cr-burst{width:130px;height:130px;display:grid;place-items:center;margin:0 auto 12px;background:#ffe600;color:#f0006b;clip-path:polygon(50% 0,61% 19%,80% 6%,82% 29%,100% 32%,88% 50%,100% 70%,78% 73%,80% 96%,60% 84%,50% 100%,39% 81%,19% 96%,18% 72%,0 67%,12% 50%,0 30%,23% 27%,20% 4%,40% 18%);transform:rotate(12deg)}
+#hs-cringe-max .cr-burst span{font-size:25px;font-weight:bold;line-height:1.05;transform:rotate(-9deg)}
+#hs-cringe-max .cr-sidebar p{font-size:clamp(18px,2.1cqw,28px);font-weight:bold;color:#fff;margin:0 0 14px;text-shadow:2px 2px #8100f2}
+#hs-cringe-max .cr-enter{font:900 clamp(14px,1.7cqw,20px)/1.3 'Comic Sans MS','Comic Neue',cursive;color:#aa003f;background:linear-gradient(#cbff7d,#4cef28);border:5px outset #adff5e;padding:12px 10px;box-shadow:4px 4px #ff0bc1;min-height:48px}
+#hs-cringe-max .cr-enter:active{border-style:inset}
+#hs-cringe-max .cr-status{display:block;color:#85f6ff;font-size:12px;margin-top:12px;min-height:18px}
+#hs-cringe-max .cr-star{position:absolute;color:#ffe600;text-shadow:3px 2px #ff03c8;pointer-events:none;z-index:2}
+#hs-cringe-max .cr-star-one{top:40px;left:60%;font-size:35px;transform:rotate(20deg)}
+#hs-cringe-max .cr-star-two{bottom:8px;left:50%;font-size:40px;color:#b0ff4f}
+#hs-cringe-max .cr-star-three{top:12px;right:-2%;font-size:27px;color:#68ffff}
+#hs-cringe-max .cr-construction{background:repeating-linear-gradient(135deg,#ffe600 0 14px,#111 14px 28px);padding:10px;color:#ffe600;text-align:center;font:900 15px/1.4 'Comic Sans MS','Comic Neue',cursive;text-shadow:2px 2px #000,-2px -2px #000,2px -2px #000,-2px 2px #000;border:3px ridge #ffe600}
+#hs-cringe-max .cr-candy{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px;margin:30px 0 20px;scroll-margin:20px}
+#hs-cringe-max .cr-pack{position:relative;min-width:0;background:linear-gradient(135deg,#5505b5aa,#f72d7a44);border:4px ridge #ff7bee;padding:15px 7px 10px;text-align:center;box-shadow:4px 4px #000}
+#hs-cringe-max .cr-pack img{display:block;width:100%;height:18cqw;object-fit:contain;margin:12px auto 12px;filter:drop-shadow(3px 3px 0 #59fbff)}
+#hs-cringe-max .cr-bun img{object-position:center 70%}
+#hs-cringe-max .cr-pack b{display:block;font-size:clamp(14px,1.7cqw,21px);color:#ffe600;text-decoration:underline}
+#hs-cringe-max .cr-pack>span:last-child{display:block;font-size:11px;line-height:1.4;color:#fff;margin-top:6px}
+#hs-cringe-max .cr-new{position:absolute;left:5px;top:-12px;background:#fffd00;color:#f0004e;font:bold 12px/1.2 'Comic Sans MS','Comic Neue',cursive;transform:rotate(-12deg);padding:4px 6px;box-shadow:2px 2px #00fff7;z-index:2}
+#hs-cringe-max .cr-footer{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 24px;padding-top:10px;border-top:3px dotted #d985ff;color:#8effdb;font-size:12px;text-align:center}
+#hs-cringe-max .cr-footer span:last-child{font-size:10px;letter-spacing:.15em;border:3px outset #bbb;background:#ccc;color:#333;padding:3px 7px}
+#hs-cringe-max .cr-book{background:#ffffc0;color:#210067;border:5px ridge #aaa;padding:20px;margin-top:22px;font-size:15px;box-shadow:6px 6px #ff00b4}
+#hs-cringe-max .cr-book p{margin:14px 0}
+#hs-cringe-max .cr-book-close{font:700 14px 'Comic Sans MS','Comic Neue',cursive;background:#ccc;color:#160526;border:4px outset #eee;padding:7px 20px;min-height:44px}
+#hs-cringe-max[data-extra="false"] .cr-star{visibility:hidden}
+#hs-cringe-max.cr-activated .cr-pack{animation:cr-wiggle 700ms ease both}
+#hs-cringe-max.cr-activated .cr-pack:nth-child(2){animation-delay:80ms}
+#hs-cringe-max.cr-activated .cr-pack:nth-child(3){animation-delay:160ms}
+#hs-cringe-max.cr-activated .cr-pack:nth-child(4){animation-delay:240ms}
+#hs-cringe-max.cr-activated .cr-pack:nth-child(5){animation-delay:320ms}
+@keyframes cr-wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-5deg) translateY(-6px)}70%{transform:rotate(4deg)}}
+@container(max-width:600px){
+ #hs-cringe-max .cr-header{padding:18px 5%;gap:10px}
+ #hs-cringe-max .cr-header img{min-width:0;width:55%}
+ #hs-cringe-max .cr-stamp{font-size:8px;padding:4px 6px}
+ #hs-cringe-max .cr-window-bar{font-size:10px}
+ #hs-cringe-max .cr-nav{gap:4px 18px;padding:7px}
+ #hs-cringe-max .cr-nav a,#hs-cringe-max .cr-nav button{font-size:11px;min-height:36px}
+ #hs-cringe-max .cr-hero{display:block;min-height:0;padding:25px 0}
+ #hs-cringe-max h1{font-size:12.9cqw}
+ #hs-cringe-max .cr-location{font-size:10px;max-width:85%}
+ #hs-cringe-max .cr-rawr{margin-top:25px;font-size:17px}
+ #hs-cringe-max .cr-sidebar{margin-top:26px;display:grid;grid-template-columns:95px 1fr;gap:0 12px;align-items:center}
+ #hs-cringe-max .cr-burst{width:95px;height:95px;grid-row:1/4;margin:0}
+ #hs-cringe-max .cr-burst span{font-size:19px}
+ #hs-cringe-max .cr-sidebar p{font-size:17px;margin-bottom:12px}
+ #hs-cringe-max .cr-enter{font-size:13px;padding:9px 4px}
+ #hs-cringe-max .cr-status{font-size:10px}
+ #hs-cringe-max .cr-star-one{top:10px;left:90%;font-size:28px}
+ #hs-cringe-max .cr-star-two{left:1%;bottom:12px;font-size:22px}
+ #hs-cringe-max .cr-star-three{display:none}
+ #hs-cringe-max .cr-construction{font-size:11px;padding:8px 4px}
+ #hs-cringe-max .cr-construction span{display:none}
+ #hs-cringe-max .cr-candy{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
+ #hs-cringe-max .cr-pack img{height:42cqw}
+ #hs-cringe-max .cr-candy .cr-pack:last-child{grid-column:1/-1;max-width:55%;justify-self:center}
+ #hs-cringe-max .cr-footer{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){#hs-cringe-max{scroll-behavior:auto}#hs-cringe-max .cr-pack{animation:none!important}}
+
+/* Standalone joke page; no shared production styles. */
+html{background:#08020e;color-scheme:dark;scroll-behavior:smooth}
+body{margin:0;padding:20px 16px 32px}
+#hs-cringe-max{max-width:1160px;margin:0 auto}
+#hs-cringe-max .cursor-interaction{cursor:pointer}
+#hs-cringe-max a:focus-visible,#hs-cringe-max button:focus-visible{outline:3px solid #ff61f4;outline-offset:5px}
+#hs-cringe-max .cr-escape{margin:26px 0 4px;text-align:center;font-size:14px}
+#hs-cringe-max .cr-escape a{color:#fff19c;text-underline-offset:4px}
+@media(max-width:600px){body{padding:6px 5px 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
