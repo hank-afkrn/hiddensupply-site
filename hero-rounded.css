@@ -1,0 +1,18 @@
+/* Approved Rounded italic concept. Only the home hero uses this font. */
+@font-face {
+  font-family: 'HS Rounded';
+  src: url('/assets/fonts/nunito-black-italic-fun.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+#house-title em {
+  font-family: 'HS Rounded', Arial, sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  font-size: 1.09em;
+  letter-spacing: -.045em;
+  line-height: 1;
+  display: inline-block;
+  padding-right: .08em;
+}

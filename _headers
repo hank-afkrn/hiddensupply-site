@@ -1,0 +1,285 @@
+/
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/about
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/about.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/brands
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/brands.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/brands/candu
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/brands/candu.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/brands/dirty-sips
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/brands/dirty-sips.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/brands/juice-bomb
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/brands/juice-bomb.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/brands/nauti-labs
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/brands/nauti-labs.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/brands/peelpals
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/brands/peelpals.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/collaborations
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/collaborations.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/contact
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/contact.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/desktop.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/index.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/mobile.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/butterd
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/butterd.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/candu-gator-gummies
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/candu-gator-gummies.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/candu-kitty-paw
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/candu-kitty-paw.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/candu-sea-worms
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/candu-sea-worms.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/diggable-drops
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/diggable-drops.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/dirty-sips-everyday
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/dirty-sips-everyday.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/dirty-sips-tropical
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/dirty-sips-tropical.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/egg-tart
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/egg-tart.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/fake-out
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/fake-out.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/fried-and-confused
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/fried-and-confused.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/juice-bomb-animal-crew
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/juice-bomb-animal-crew.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/juice-bomb-easter-crew
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/juice-bomb-easter-crew.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/juice-bomb-frosty-creatures
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/juice-bomb-frosty-creatures.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/juice-bomb-space-astronaut
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/juice-bomb-space-astronaut.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/lucky-bun
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/lucky-bun.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/peelpal-giant-grape
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/peelpal-giant-grape.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/peelpal-giant-mango
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/peelpal-giant-mango.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/peelpal-giant-peach
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/peelpal-giant-peach.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/peelpal-mixed-assortment
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/peelpal-mixed-assortment.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/swedish-style
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/products/swedish-style.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/retailers
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/retailers.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/wholesale
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/wholesale.html
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+# Search exclusion applies only to the joke page.
+/cringe
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/cringe/
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/cringe.html
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+
+/assets/cringe/*
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: same-origin
+  X-Content-Type-Options: nosniff
+

@@ -1,0 +1,14 @@
+.contact-draft[hidden]{display:none!important}
+.contact-draft{grid-column:1/-1;min-width:0;padding:24px;border:1px solid #171713;border-radius:8px;background:#fffef8;color:#171713}
+.contact-draft .draft-recipient{font-size:14px;line-height:1.5;margin:0 0 8px;overflow-wrap:anywhere}
+.contact-draft .draft-instruction{font-size:14px;line-height:1.5;margin:0 0 20px}
+.contact-draft #draft-link{display:inline-flex;align-items:center;background:#171713;color:#fffef8;padding:14px 18px;border-radius:4px;font-size:14px;font-weight:700;text-decoration:none;margin:0 10px 10px 0}
+.contact-draft #copy-message{padding:13px 16px;border:1px solid currentColor;border-radius:4px;background:transparent;color:inherit;font:inherit;font-size:14px;margin:0 0 10px;cursor:pointer}
+.contact-draft pre{white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;font-size:14px;line-height:1.6;margin:12px 0 0;max-width:100%}
+.inquiry-status{grid-column:1/-1;margin:0;font-size:14px;line-height:1.5}
+.inquiry-status:empty{display:none}
+.collab-form :is(a,button,input,select,textarea):focus-visible{outline:3px solid #665200;outline-offset:4px}
+.contact-draft #send-message{display:inline-flex;align-items:center;background:#171713;color:#fffef8;padding:14px 18px;border:0;border-radius:4px;font:inherit;font-size:14px;font-weight:700;margin:0 10px 10px 0;cursor:pointer}
+[data-contact-mode="netlify"] .contact-draft #draft-link{display:block;width:fit-content;background:transparent;color:inherit;padding:8px 0;font-weight:400;text-decoration:underline;margin:0 0 10px}
+.collab-form [disabled]{cursor:wait;opacity:.6}
+@media(max-width:700px){.contact-draft{padding:18px}.contact-draft #draft-link{display:flex;justify-content:center;margin-right:0}}

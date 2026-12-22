@@ -1,0 +1,2 @@
+.legacy-fragment,.fragment-alias{position:absolute!important;display:block!important;flex:none!important;grid-area:auto!important;width:0!important;height:0!important;min-width:0!important;min-height:0!important;padding:0!important;margin:0!important;border:0!important;overflow:hidden;pointer-events:none;scroll-margin-top:100px}
+@media(max-width:700px){body.page.theme-peel a[href="/#peel-pals"]{display:none!important}}

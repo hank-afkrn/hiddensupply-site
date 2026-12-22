@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html><head><meta name="robots" content="noindex"><meta charset="UTF-8">
+<style>
+body { margin: 40px; background: #ccc; display: flex; justify-content: center; }
+.nf-label{font-family:'Helvetica Neue',Arial,Helvetica,sans-serif;color:#000;background:#fff;border:none;padding:0;font-size:10px;line-height:1.2;width:280px;box-sizing:border-box;margin:0 auto;-webkit-font-smoothing:antialiased;page-break-inside:avoid;break-inside:avoid;}
+.nf-panel{border:2px solid #000;padding:5px 6px 4px;box-sizing:border-box;}
+.nf-support{margin-top:6px;padding:0;}
+.nf-title{font-size:30px;font-weight:900;letter-spacing:-0.5px;line-height:0.95;border-bottom:1px solid #000;padding-bottom:2px;margin-bottom:3px;}
+.nf-spc{font-size:10px;font-weight:400;margin-bottom:0;line-height:1.2;}
+.nf-ss-label-rl{display:block;font-size:10px;font-weight:700;line-height:1.2;margin-bottom:0;}
+.nf-ss-val{display:block;font-size:10px;font-weight:700;text-align:right;line-height:1.2;}
+.nf-ss-row{display:none;}.nf-ss-label{display:none;}.nf-ss{display:none;}
+.nf-serving-divider{border:none;border-top:8px solid #000;margin:2px 0 0;}
+.nf-aps{font-size:9px;font-weight:900;color:#000;padding:1px 0 0;margin-bottom:0;line-height:1.1;}
+.nf-cal-row{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:4px solid #000;padding:0 0 2px;margin-top:0;margin-bottom:0;}
+.nf-cal-lbl{font-size:17px;font-weight:900;line-height:1;}
+.nf-cal-num{font-size:36px;font-weight:900;line-height:1;}
+.nf-pct-hdr{text-align:right;font-size:8px;font-weight:700;border-bottom:0.75px solid #000;padding:1.5px 0;margin-bottom:0;line-height:1.3;}
+.nf-nr{display:flex;justify-content:space-between;align-items:baseline;font-size:9px;padding:2px 0;line-height:1.3;border-bottom:0.75px solid #000;}
+.nf-nr.bld{font-size:9px;font-weight:700;border-bottom:0.75px solid #000;border-top:none;}
+.nf-nr.bld-first{font-size:9px;font-weight:700;border-bottom:0.75px solid #000;}
+.nf-nr.sub{padding-left:11px;font-weight:400;font-size:9px;}
+.nf-nr.subsub{padding-left:20px;font-weight:400;font-size:9px;}
+.nf-nr .pct{font-weight:700;padding-left:4px;white-space:nowrap;}
+.nf-nr.protein-row{border-bottom:8px solid #000;}
+.nf-nr.micro{padding:1.5px 0;}
+.nf-nr.last-row{border-bottom:4px solid #000;}
+.nf-foot{font-size:7.5px;line-height:1.3;padding-top:3px;margin-top:2px;color:#000;border-top:0.75px solid #000;}
+.nf-ing{font-size:8px;line-height:1.45;margin-top:0;color:#000;}
+.nf-all{font-size:8px;font-weight:700;margin-top:3px;line-height:1.35;}
+.nf-wt{font-size:8px;margin-top:3px;color:#000;font-weight:700;letter-spacing:.02em;}
+.nf-dist{font-size:8px;margin-top:6px;color:#000;line-height:1.6;text-align:left;border-top:0.75px solid #000;padding-top:5px;}
+.nf-dist .nf-dist-line{display:block;text-transform:uppercase;letter-spacing:0.02em;}
+.nf-dist .nf-origin-line{display:block;font-weight:700;text-transform:uppercase;letter-spacing:0.02em;}
+.nf-dist .nf-website-line{display:block;text-transform:uppercase;letter-spacing:0.02em;}
+.nf-barcode-zone{margin-top:8px;padding-top:6px;border-top:0.75px solid #000;display:flex;flex-direction:column;align-items:center;gap:2px;}
+.nf-barcode-zone svg{max-width:100%;}
+</style>
+</head><body>
+<div class="nf-label">
+  <div class="nf-panel">
+    <div class="nf-title">Nutrition Facts</div>
+    <div class="nf-spc">5 servings per container</div>
+    <div class="nf-ss-label-rl">Serving size</div>
+    <div class="nf-ss-val">About 3 Pieces (1 oz) (28g)</div>
+    <div class="nf-serving-divider"></div>
+    <div class="nf-aps">Amount Per Serving</div>
+    <div class="nf-cal-row"><div class="nf-cal-lbl">Calories</div><div class="nf-cal-num">90</div></div>
+    <div class="nf-pct-hdr">% Daily Value*</div>
+    <div class="nf-nr bld-first"><span><b>Total Fat</b> 0g</span><span class="pct">0%</span></div>
+    <div class="nf-nr sub"><span>Saturated Fat 0g</span><span class="pct">0%</span></div>
+    <div class="nf-nr sub"><span><em>Trans</em> Fat 0g</span><span></span></div>
+    <div class="nf-nr bld"><span><b>Cholesterol</b> 0mg</span><span class="pct">0%</span></div>
+    <div class="nf-nr bld"><span><b>Sodium</b> 35mg</span><span class="pct">2%</span></div>
+    <div class="nf-nr bld"><span><b>Total Carbohydrate</b> 23g</span><span class="pct">8%</span></div>
+    <div class="nf-nr sub"><span>Dietary Fiber 0g</span><span class="pct">0%</span></div>
+    <div class="nf-nr sub"><span>Total Sugars 3g</span><span></span></div>
+    <div class="nf-nr subsub"><span>Includes 3g Added Sugars</span><span class="pct">6%</span></div>
+    <div class="nf-nr bld protein-row"><span><b>Protein</b> 0g</span><span></span></div>
+    <div class="nf-nr micro"><span>Vitamin D 0mcg</span><span class="pct">0%</span></div>
+    <div class="nf-nr micro"><span>Calcium 0mg</span><span class="pct">0%</span></div>
+    <div class="nf-nr micro"><span>Iron 0mg</span><span class="pct">0%</span></div>
+    <div class="nf-nr micro last-row"><span>Potassium 0mg</span><span class="pct">0%</span></div>
+    <div class="nf-foot">*The % Daily Value (DV) tells you how much a nutrient in a serving of food contributes to a daily diet. 2,000 calories a day is used for general nutrition advice.</div>
+  </div>
+  <div class="nf-support">
+    <div class="nf-ing"><strong>INGREDIENTS:</strong> GLUCOSE SYRUP, SUGAR, CONCENTRATED APPLE JUICE (5%), CARRAGEENAN, PECTIN, MALIC ACID, CITRIC ACID, SODIUM CITRATE, ARTIFICIAL COLORS (YELLOW 5, RED 40, BLUE 1, YELLOW 6), NATURAL &amp; ARTIFICIAL FLAVORS. WAX BOTTLE INGREDIENTS: FOOD-GRADE WAX.</div>
+    <div class="nf-all">Contains: No major allergens.</div>
+    <div class="nf-wt">NET WT 5 OZ (142g)</div>
+    <div class="nf-dist">
+      <span class="nf-dist-line"><b>DISTRIBUTED BY:</b> Hidden Supply</span>
+      <span class="nf-dist-line">Los Angeles, CA 90210</span>
+      <span class="nf-website-line">HIDDENSUPPLY.CO</span>
+      <span class="nf-origin-line">PRODUCT OF CHINA</span>
+    </div>
+    <div class="nf-barcode-zone" style="display:flex;">
+      <div style="background:repeating-linear-gradient(90deg,#000 0,#000 2px,#fff 2px,#fff 4px);height:50px;width:140px;opacity:0.85;"></div>
+      <div style="font-size:7px;font-weight:700;letter-spacing:0.1em;margin-top:2px;">0 12345 67890 5</div>
+    </div>
+  </div>
+</div>
+</body></html>
