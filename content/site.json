@@ -1,0 +1,1037 @@
+{
+  "logo": {
+    "src": "assets/library/hidden-supply-logo.webp",
+    "alt": "Hidden Supply"
+  },
+  "worlds": [
+    {
+      "id": "juice-bomb",
+      "name": "Juice Bomb",
+      "theme": "juice",
+      "products": [
+        {
+          "id": "jb-astronaut",
+          "name": "Space Astronaut",
+          "category": "Juice-filled wax candy",
+          "front": "assets/v9-final/astronaut-front.png",
+          "back": "assets/library/astronaut-both-drive.webp",
+          "details": "Astronaut-shaped wax candy with a fruity liquid center. Bite the wax, sip the filling, then chew and discard the wax.",
+          "alt": "Juice Bomb Space Astronaut front packaging",
+          "hook": "A small crew with a big universe to explore.",
+          "description": "Astronaut-shaped wax candy with a fruity liquid center. Bite the wax, sip the filling, then chew and discard the wax.",
+          "facts": [
+            "Juice-filled wax candy",
+            "5 oz (142 g) pouch",
+            "Bite the wax, sip the center; do not swallow the wax."
+          ],
+          "experience": "Bite. Sip. Chew.",
+          "worldLine": "Juice Bomb sends little candy crews on big adventures.",
+          "gallery": [
+            {
+              "src": "assets/world7/juice-moon.webp",
+              "caption": "Space Astronaut / in its world",
+              "kind": "Reference-led campaign image"
+            }
+          ],
+          "frontFrame": [
+            0.0594843462,
+            0.0576243094,
+            0.8810313076,
+            0.8819889503
+          ],
+          "backFrame": [
+            0.5032552083333334,
+            0.048828125,
+            0.4544270833333333,
+            0.888671875
+          ],
+          "path": "/products/juice-bomb-space-astronaut",
+          "brandId": "juice-bomb",
+          "format": "Wax candy in a pouch",
+          "weight": "5 oz (142 g)",
+          "flavors": [
+            "Assorted fruity flavors"
+          ],
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "jb-animal",
+          "name": "Animal Crew",
+          "category": "Juice-filled wax candy",
+          "front": "assets/art/mattes/jb-animal-matte.webp",
+          "back": "assets/library/jb-animal-back.webp",
+          "details": "Animal-shaped wax candy with a fruity liquid center. Meet a different cast of characters with the same bite-sip-chew experience.",
+          "alt": "Juice Bomb Animal Crew front packaging",
+          "hook": "The crew's taking a field trip.",
+          "description": "Animal-shaped wax candy with a fruity liquid center. Meet a different cast of characters with the same bite-sip-chew experience.",
+          "facts": [
+            "Juice-filled wax candy",
+            "5 oz (142 g) pouch",
+            "Bite the wax, sip the center; do not swallow the wax."
+          ],
+          "experience": "Bite. Sip. Chew.",
+          "worldLine": "Little characters. Plenty to explore.",
+          "gallery": [
+            {
+              "src": "assets/lifestyle-v4/juice.webp",
+              "caption": "Animal Crew / in its world",
+              "kind": "Reference-led campaign image"
+            }
+          ],
+          "frontFrame": [
+            0.0949355433,
+            0.0823342541,
+            0.8092081031,
+            0.8180662983
+          ],
+          "backFrame": [
+            0.07918968692449356,
+            0.08977900552486189,
+            0.8416206261510129,
+            0.8390883977900553
+          ],
+          "path": "/products/juice-bomb-animal-crew",
+          "brandId": "juice-bomb",
+          "format": "Wax candy in a pouch",
+          "weight": "5 oz (142 g)",
+          "flavors": [
+            "Assorted fruity flavors"
+          ],
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "jb-frosty",
+          "name": "Frosty Creatures",
+          "category": "Juice-filled wax candy",
+          "front": "assets/blend6/frosty-front.webp",
+          "details": "Winter-inspired wax candy characters with fruity liquid centers. A seasonal crew from the Juice Bomb world.",
+          "seasonal": true,
+          "hook": "A little winter company.",
+          "description": "Winter-inspired wax candy characters with fruity liquid centers. A seasonal crew from the Juice Bomb world.",
+          "facts": [
+            "Juice-filled wax candy",
+            "5 oz (140 g) pouch",
+            "Winter-inspired character shapes"
+          ],
+          "experience": "Bite. Sip. Chew.",
+          "worldLine": "A seasonal visit from Juice Bomb.",
+          "back": "assets/v8/JuiceBomb_FrostyCreatures_Back.webp",
+          "gallery": [
+            {
+              "src": "assets/v7/winter-studio.webp",
+              "caption": "Frosty Creatures / in its world",
+              "kind": "Reference-led campaign image"
+            }
+          ],
+          "frontFrame": [
+            0.1541307815,
+            0.0264433812,
+            0.6933333333,
+            0.9471132376
+          ],
+          "backFrame": [
+            0.1533203125,
+            0.041015625,
+            0.6806640625,
+            0.908203125
+          ],
+          "path": "/products/juice-bomb-frosty-creatures",
+          "brandId": "juice-bomb",
+          "format": "Wax candy in a pouch",
+          "weight": "5 oz (140 g)",
+          "flavors": [
+            "Assorted fruity flavors"
+          ],
+          "alt": "Juice Bomb Frosty Creatures front packaging",
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "jb-easter",
+          "name": "Easter Crew",
+          "category": "Juice-filled wax candy",
+          "front": "assets/blend6/easter-front.webp",
+          "details": "Easter-inspired wax candy shapes with fruity liquid centers. A little springtime character from Juice Bomb.",
+          "seasonal": true,
+          "hook": "A spring field trip.",
+          "description": "Easter-inspired wax candy shapes with fruity liquid centers. A little springtime character from Juice Bomb.",
+          "facts": [
+            "Juice-filled wax candy",
+            "5 oz (142 g) pouch",
+            "Easter-inspired character shapes"
+          ],
+          "experience": "Bite. Sip. Chew.",
+          "worldLine": "A seasonal crew from the Juice Bomb world.",
+          "back": "assets/v8/JuiceBomb_Easter_Back.webp",
+          "gallery": [
+            {
+              "src": "assets/v7/easter-studio.webp",
+              "caption": "Easter Crew / in its world",
+              "kind": "Reference-led campaign image"
+            }
+          ],
+          "frontFrame": [
+            0.0613443831,
+            0.0497928177,
+            0.8800736648,
+            0.894198895
+          ],
+          "backFrame": [
+            0.07826887661141804,
+            0.09046961325966851,
+            0.8425414364640884,
+            0.8363259668508287
+          ],
+          "path": "/products/juice-bomb-easter-crew",
+          "brandId": "juice-bomb",
+          "format": "Wax candy in a pouch",
+          "weight": "5 oz (142 g)",
+          "flavors": [
+            "Assorted fruity flavors"
+          ],
+          "alt": "Juice Bomb Easter Crew front packaging",
+          "flavorLabel": "Flavors"
+        }
+      ],
+      "intro": "Juice-filled wax candy in astronaut, animal and seasonal character shapes. Bite the wax, sip the fruity center, then chew and discard the wax.",
+      "path": "/brands/juice-bomb",
+      "headline": "Small crew. Big universe.",
+      "description": "Juice-filled wax candy in astronaut, animal and seasonal character shapes. Bite the wax, sip the fruity center, then chew and discard the wax.",
+      "logo": "assets/blend6/logo-juice.webp",
+      "logoFrame": [
+        0.04557287385304509,
+        0.031249777587986194,
+        0.9394531818809544,
+        0.8896480552293513
+      ]
+    },
+    {
+      "id": "dirty-sips",
+      "name": "Dirty Sips",
+      "theme": "sips",
+      "products": [
+        {
+          "id": "ds-everyday",
+          "name": "Everyday",
+          "category": "Drink-inspired wax candy",
+          "front": "assets/art/mattes/ds-everyday-matte.webp",
+          "back": "assets/library/ds-everyday-back.webp",
+          "details": "Little wax bottles with soda-inspired liquid centers. Everyday brings together Tropical Breeze, Fresh Lime Fizz, Blue Razz Splash and Strawberry Wave.",
+          "alt": "Dirty Sips Everyday front packaging",
+          "hook": "A little trip to the soda shop.",
+          "description": "Little wax bottles with soda-inspired liquid centers. Everyday brings together Tropical Breeze, Fresh Lime Fizz, Blue Razz Splash and Strawberry Wave.",
+          "facts": [
+            "Tropical Breeze · Fresh Lime Fizz",
+            "Blue Razz Splash · Strawberry Wave",
+            "5 oz (142 g) pouch",
+            "Spit out the wax after chewing."
+          ],
+          "experience": "Bite the top. Sip the center.",
+          "worldLine": "Dirty Sips brings soda-shop fun into a candy world of its own.",
+          "gallery": [
+            {
+              "src": "assets/v8/sips-closeup.webp",
+              "caption": "A little bite. A juicy center.",
+              "kind": "Reference-led candy close-up"
+            },
+            {
+              "src": "assets/world7/sips-social.webp",
+              "caption": "Everyday / in its world",
+              "kind": "Reference-led campaign image"
+            }
+          ],
+          "frontFrame": [
+            0.0546593002,
+            0.0475552486,
+            0.8925230203,
+            0.9028176796
+          ],
+          "backFrame": [
+            0.07550644567219153,
+            0.09461325966850828,
+            0.848987108655617,
+            0.8232044198895028
+          ],
+          "path": "/products/dirty-sips-everyday",
+          "brandId": "dirty-sips",
+          "format": "Bottle-shaped wax candy in a pouch",
+          "weight": "5 oz (142 g)",
+          "flavors": [
+            "Tropical Breeze",
+            "Fresh Lime Fizz",
+            "Blue Razz Splash",
+            "Strawberry Wave"
+          ],
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "ds-tropical",
+          "name": "Tropical",
+          "category": "Drink-inspired wax candy",
+          "front": "assets/art/mattes/ds-tropical-matte.webp",
+          "back": "assets/library/ds-tropical-back.webp",
+          "details": "Little wax bottles with a tropical flavor mix. Mango Fresca, Peach Sunrise, Blue Lagoon and Island Rush give the soda-shop break a change of scenery.",
+          "alt": "Dirty Sips Tropical front packaging",
+          "hook": "Your soda break went tropical.",
+          "description": "Little wax bottles with a tropical flavor mix. Mango Fresca, Peach Sunrise, Blue Lagoon and Island Rush give the soda-shop break a change of scenery.",
+          "facts": [
+            "Mango Fresca · Peach Sunrise",
+            "Blue Lagoon · Island Rush",
+            "5 oz (142 g) pouch",
+            "Spit out the wax after chewing."
+          ],
+          "experience": "Bite the top. Sip the center.",
+          "worldLine": "A little getaway inside the Dirty Sips world.",
+          "gallery": [
+            {
+              "src": "assets/world7/sips-social.webp",
+              "caption": "Tropical / in its world",
+              "kind": "Reference-led campaign image"
+            }
+          ],
+          "frontFrame": [
+            0.0585267035,
+            0.0533977901,
+            0.882946593,
+            0.8862983425
+          ],
+          "backFrame": [
+            0.07826887661141804,
+            0.08977900552486189,
+            0.8425414364640884,
+            0.835635359116022
+          ],
+          "path": "/products/dirty-sips-tropical",
+          "brandId": "dirty-sips",
+          "format": "Bottle-shaped wax candy in a pouch",
+          "weight": "5 oz (142 g)",
+          "flavors": [
+            "Mango Fresca",
+            "Peach Sunrise",
+            "Blue Lagoon",
+            "Island Rush"
+          ],
+          "flavorLabel": "Flavors"
+        }
+      ],
+      "intro": "Little wax bottles with soda-inspired liquid centers. Everyday and Tropical bring their own flavor mixes to the candy version of a soda-shop hangout.",
+      "path": "/brands/dirty-sips",
+      "headline": "A tiny soda social.",
+      "description": "Little wax bottles with soda-inspired liquid centers. Everyday and Tropical bring their own flavor mixes to the candy version of a soda-shop hangout.",
+      "logo": "assets/blend6/logo-sips.webp",
+      "logoFrame": [
+        0.024272220127427947,
+        0.1901023945612327,
+        0.9668281269638697,
+        0.6425764746326872
+      ]
+    },
+    {
+      "id": "nauti-labs",
+      "name": "Nauti Labs",
+      "theme": "labs",
+      "products": [
+        {
+          "id": "lucky-bun",
+          "name": "Lucky Bun",
+          "category": "Mystery marshmallow candy",
+          "front": "assets/v9/lucky-pack.webp",
+          "details": "A mystery marshmallow bun tucked inside a little steamer-style pack. Open the lid to meet a soft, squishy bun with its own face and folds.",
+          "alt": "Nauti Labs Lucky Bun front packaging",
+          "hook": "Your order is a surprise.",
+          "description": "A mystery marshmallow bun tucked inside a little steamer-style pack. Open the lid to meet a soft, squishy bun with its own face and folds.",
+          "facts": [
+            "Mystery marshmallow candy",
+            "2.65 oz (75 g) pack",
+            "One mystery bun in a steamer-style pack",
+            "Edible candy, not a squishy toy."
+          ],
+          "experience": "Open it. Meet your bun. Take a bite.",
+          "worldLine": "Lucky Bun lives in Nauti Labs, where familiar food shapes hide a sweet surprise.",
+          "gallery": [
+            {
+              "src": "assets/v9/bun-real-family.webp",
+              "caption": "A few of the faces you might meet. One mystery bun per pack.",
+              "frame": [
+                0.035,
+                0.335,
+                0.925,
+                0.365
+              ]
+            }
+          ],
+          "frontFrame": [
+            0.0331259968,
+            0.0558532695,
+            0.9313556619,
+            0.9441467305
+          ],
+          "back": "assets/v9-final/bun-back.png",
+          "backFrame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "path": "/products/lucky-bun",
+          "brandId": "nauti-labs",
+          "format": "One mystery marshmallow bun in steamer-style packaging",
+          "weight": "2.65 oz (75 g)",
+          "flavors": [
+            "Cherry",
+            "Pineapple",
+            "Apple",
+            "Grape",
+            "Orange",
+            "Blueberry"
+          ],
+          "flavorLabel": "Flavors include"
+        },
+        {
+          "id": "butterd",
+          "name": "Butter’d",
+          "category": "Vanilla marshmallow butter stick",
+          "front": "assets/art/mattes/butterd-matte.webp",
+          "details": "Vanilla marshmallow shaped and packed like a butter stick. It looks ready for the bread basket; the first bite gives it away.",
+          "alt": "Nauti Labs Butter’d front packaging",
+          "hook": "The bread course took a sweet turn.",
+          "description": "Vanilla marshmallow shaped and packed like a butter stick. It looks ready for the bread basket; the first bite gives it away.",
+          "facts": [
+            "Vanilla marshmallow",
+            "4 oz (113 g)",
+            "Butter-stick shape"
+          ],
+          "experience": "Unwrap. Take a bite. Enjoy the double take.",
+          "worldLine": "A little Nauti Labs experiment, served straight-faced.",
+          "gallery": [
+            {
+              "src": "assets/v7/butter-table.webp",
+              "caption": "Butter’d / in its world",
+              "kind": "Reference-led campaign image"
+            },
+            {
+              "src": "assets/v7/butter-table.webp",
+              "caption": "Vanilla marshmallow, dressed like a butter stick.",
+              "kind": "Detail from the campaign image",
+              "detail": true
+            }
+          ],
+          "frontFrame": [
+            0.2682273113,
+            2.9985e-05,
+            0.4745716709,
+            0.999970015
+          ],
+          "back": "assets/v9-final/butter-back.png",
+          "backFrame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "path": "/products/butterd",
+          "brandId": "nauti-labs",
+          "format": "Marshmallow butter stick",
+          "weight": "4 oz (113 g)",
+          "flavors": [
+            "Vanilla"
+          ],
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "fried-confused",
+          "name": "Fried & Confused",
+          "category": "Chicken marshmallow kit",
+          "front": "assets/blend6/fried.webp",
+          "details": "Six chicken-shaped marshmallow pieces with a sweet dipping sauce sachet. A familiar-looking meal with a soft candy center and a crunchy coating.",
+          "hook": "Looks like fried chicken. Tastes like candy.",
+          "description": "Six chicken-shaped marshmallow pieces with a sweet dipping sauce sachet. A familiar-looking meal with a soft candy center and a crunchy coating.",
+          "facts": [
+            "Six chicken-shaped marshmallow pieces",
+            "One sweet dipping sauce sachet",
+            "120 g kit"
+          ],
+          "experience": "Open. Dip. Bite.",
+          "worldLine": "Nauti Labs gives ordinary food shapes an unexpected sweet side.",
+          "gallery": [
+            {
+              "src": "assets/v7/chicken-table.webp",
+              "caption": "Fried & Confused / in its world",
+              "kind": "Reference-led campaign image"
+            },
+            {
+              "src": "assets/v7/chicken-table.webp",
+              "caption": "Chicken-shaped marshmallow. Sweet dipping sauce.",
+              "kind": "Detail from the campaign image",
+              "detail": true
+            }
+          ],
+          "frontFrame": [
+            0.1007053637,
+            0.0157958478,
+            0.8000587803,
+            0.9329411765
+          ],
+          "back": "assets/v9-final/fried-back.png",
+          "backFrame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "path": "/products/fried-and-confused",
+          "brandId": "nauti-labs",
+          "format": "Marshmallow kit with dipping sauce",
+          "weight": "120 g",
+          "flavors": [],
+          "alt": "Nauti Labs Fried & Confused front packaging",
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "fake-out",
+          "name": "Fake Out",
+          "category": "Fried chicken marshmallow meal kit",
+          "front": "assets/blend6/fakeout.webp",
+          "details": "A fried-chicken-style candy meal kit with six marshmallow pieces and a sweet dipping sauce sachet. The box sets the scene; the first bite gives it away.",
+          "hook": "A familiar order. A sweet surprise.",
+          "description": "A fried-chicken-style candy meal kit with six marshmallow pieces and a sweet dipping sauce sachet. The box sets the scene; the first bite gives it away.",
+          "facts": [
+            "Six marshmallow pieces",
+            "One sweet dipping sauce sachet",
+            "120 g box"
+          ],
+          "experience": "Open. Dip. Bite.",
+          "worldLine": "Another sweet experiment from Nauti Labs.",
+          "gallery": [
+            {
+              "src": "assets/world7/chicken-service.webp",
+              "caption": "Fake Out / in its world",
+              "kind": "Reference-led campaign image"
+            }
+          ],
+          "frontFrame": [
+            0.1144158707,
+            0.0256401384,
+            0.7748420279,
+            0.9158477509
+          ],
+          "back": "assets/v9-final/fake-back.png",
+          "backFrame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "path": "/products/fake-out",
+          "brandId": "nauti-labs",
+          "format": "Marshmallow meal kit with dipping sauce",
+          "weight": "120 g",
+          "flavors": [],
+          "alt": "Nauti Labs Fake Out front packaging",
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "nl-swedish",
+          "name": "Swedish Style",
+          "category": "Foam candy",
+          "description": "Soft, squishy foam candy in a colorful mix. A different texture to explore in the Nauti Labs world.",
+          "facts": [
+            "Swedish-style foam candy",
+            "8 oz (227 g) pouch",
+            "Soft, squishy texture"
+          ],
+          "front": "assets/v95-cutouts/nl-swedish-front-alpha-v1.png",
+          "back": "assets/v8/NautiLabs_SwedishStyle_Back.webp",
+          "worldLine": "A little candy curiosity. Made by Nauti Labs.",
+          "gallery": [],
+          "frontFrame": [
+            0.1685645933,
+            0.020861244,
+            0.6891866029,
+            0.9471132376
+          ],
+          "backFrame": [
+            0.140625,
+            0.0263671875,
+            0.681640625,
+            0.9296875
+          ],
+          "path": "/products/swedish-style",
+          "brandId": "nauti-labs",
+          "details": "Soft, squishy foam candy in a colorful mix. A different texture to explore in the Nauti Labs world.",
+          "format": "Foam candy in a pouch",
+          "weight": "8 oz (227 g)",
+          "flavors": [],
+          "alt": "Nauti Labs Swedish Style front packaging",
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "nl-diggable",
+          "name": "Diggable Drops",
+          "category": "Crystal candy",
+          "description": "Colorful, bite-size crystal candy with a chewy texture and fruity flavor. A little discovery from Nauti Labs.",
+          "facts": [
+            "Crystal candy",
+            "Fruity flavors",
+            "5 oz (140 g) pouch"
+          ],
+          "front": "assets/v95-cutouts/nl-diggable-front-alpha-v1.png",
+          "back": "assets/v8/NautiLabs_DiggableDrops_Back.webp",
+          "worldLine": "A little candy curiosity. Made by Nauti Labs.",
+          "gallery": [],
+          "frontFrame": [
+            0.0738305709,
+            0.0753314917,
+            0.8532596685,
+            0.8590055249
+          ],
+          "backFrame": [
+            0.0856353591160221,
+            0.09392265193370165,
+            0.8296500920810314,
+            0.8446132596685083
+          ],
+          "path": "/products/diggable-drops",
+          "brandId": "nauti-labs",
+          "details": "Colorful, bite-size crystal candy with a chewy texture and fruity flavor. A little discovery from Nauti Labs.",
+          "format": "Crystal candy in a pouch",
+          "weight": "5 oz (140 g)",
+          "flavors": [
+            "Fruity flavors"
+          ],
+          "alt": "Nauti Labs Diggable Drops front packaging",
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "nl-egg-tart",
+          "name": "Egg Tart",
+          "category": "Peelable gummy",
+          "description": "An egg-tart-shaped peelable gummy with a sweet custard candy center. Peel back the outer layer for the reveal.",
+          "facts": [
+            "Peelable custard candy",
+            "Egg-tart-inspired shape",
+            "8 oz (227 g) pouch"
+          ],
+          "front": "assets/v95-cutouts/nl-egg-tart-front-alpha-v1.png",
+          "back": "assets/v8/NautiLabs_EggTart_Back.webp",
+          "worldLine": "A little candy curiosity. Made by Nauti Labs.",
+          "gallery": [],
+          "frontFrame": [
+            0.0671086556,
+            0.0728314917,
+            0.8676243094,
+            0.845359116
+          ],
+          "backFrame": [
+            0.0856353591160221,
+            0.09530386740331492,
+            0.8278084714548803,
+            0.7921270718232044
+          ],
+          "path": "/products/egg-tart",
+          "brandId": "nauti-labs",
+          "details": "An egg-tart-shaped peelable gummy with a sweet custard candy center. Peel back the outer layer for the reveal.",
+          "format": "Peelable gummy candy in a pouch",
+          "weight": "8 oz (227 g)",
+          "flavors": [
+            "Custard"
+          ],
+          "alt": "Nauti Labs Egg Tart front packaging",
+          "flavorLabel": "Flavors"
+        }
+      ],
+      "intro": "Mystery marshmallow buns, a vanilla marshmallow butter stick and chicken-shaped candy kits. Keep exploring for foam candy, crystal candy and peelable egg tart gummies.",
+      "path": "/brands/nauti-labs",
+      "headline": "Wait. That’s candy?",
+      "description": "Mystery marshmallow buns, a vanilla marshmallow butter stick and chicken-shaped candy kits. Keep exploring for foam candy, crystal candy and peelable egg tart gummies.",
+      "logo": "assets/blend6/logo-nauti.webp",
+      "logoFrame": [
+        0.021178324610634205,
+        0.11187838442048785,
+        0.9562615528348852,
+        0.7762432311590243
+      ]
+    },
+    {
+      "id": "peel-pals",
+      "name": "PeelPal",
+      "theme": "peel",
+      "products": [
+        {
+          "id": "pp-peach",
+          "name": "Giant Peach",
+          "category": "Peelable gummy",
+          "front": "assets/art/mattes/pp-peach-matte.webp",
+          "back": "assets/library/pp-peach-back.webp",
+          "details": "A giant peach-shaped gummy with an outer layer you can peel. The fruit-shaped package gives you a good look at what’s inside.",
+          "alt": "PeelPal Giant Peach front packaging",
+          "hook": "Big peach. Little break.",
+          "description": "A giant peach-shaped gummy with an outer layer you can peel. The fruit-shaped package gives you a good look at what’s inside.",
+          "facts": [
+            "Peelable gummy candy",
+            "4.76 oz (135 g)",
+            "Peach-shaped gummy and package"
+          ],
+          "experience": "Unwrap. Peel. Enjoy.",
+          "worldLine": "PeelPal makes the peel part of the fun.",
+          "gallery": [
+            {
+              "src": "assets/v7/orchard-wide.webp",
+              "pack": "assets/art/mattes/pp-peach-matte.webp",
+              "caption": "Giant Peach / a little orchard escape",
+              "kind": "Original pack in an illustrated setting"
+            }
+          ],
+          "frontFrame": [
+            0.0612440191,
+            0.0265869219,
+            0.8791068581,
+            0.9396491228
+          ],
+          "backFrame": [
+            0.1103515625,
+            0.0732421875,
+            0.775390625,
+            0.814453125
+          ],
+          "path": "/products/peelpal-giant-peach",
+          "brandId": "peel-pals",
+          "format": "Giant peelable gummy in a fruit-shaped pack",
+          "weight": "4.76 oz (135 g)",
+          "flavors": [],
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "pp-mango",
+          "name": "Giant Mango",
+          "category": "Peelable gummy",
+          "front": "assets/art/mattes/pp-mango-matte.webp",
+          "back": "assets/library/pp-mango-back.webp",
+          "details": "A giant mango-shaped gummy with a peelable outer layer. Unwrap it, pull back the peel and enjoy the candy underneath.",
+          "alt": "PeelPal Giant Mango front packaging",
+          "hook": "Take your time with this one.",
+          "description": "A giant mango-shaped gummy with a peelable outer layer. Unwrap it, pull back the peel and enjoy the candy underneath.",
+          "facts": [
+            "Peelable gummy candy",
+            "4.76 oz (135 g)",
+            "Mango-shaped gummy and package"
+          ],
+          "experience": "Unwrap. Peel. Enjoy.",
+          "worldLine": "Big fruit shapes and small, satisfying breaks.",
+          "gallery": [
+            {
+              "src": "assets/v7/orchard-wide.webp",
+              "pack": "assets/art/mattes/pp-mango-matte.webp",
+              "caption": "Giant Mango / a little orchard escape",
+              "kind": "Original pack in an illustrated setting"
+            }
+          ],
+          "frontFrame": [
+            0.1418167203,
+            0.0,
+            0.7348553055,
+            0.9526898734
+          ],
+          "backFrame": [
+            0.111328125,
+            0.0,
+            0.73828125,
+            0.9599609375
+          ],
+          "path": "/products/peelpal-giant-mango",
+          "brandId": "peel-pals",
+          "format": "Giant peelable gummy in a fruit-shaped pack",
+          "weight": "4.76 oz (135 g)",
+          "flavors": [],
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "pp-grape",
+          "name": "Giant Grape",
+          "category": "Peelable gummy candy",
+          "front": "assets/art/mattes/pp-grape-matte.webp",
+          "back": "assets/v7/source/PeelPals_GiantGrape_Back.png",
+          "description": "A giant grape-shaped gummy with a peelable outer layer. Big fruit, a little break and a satisfying reveal.",
+          "details": "A giant grape-shaped gummy with a peelable outer layer. Big fruit, a little break and a satisfying reveal.",
+          "facts": [
+            "Peelable gummy candy",
+            "4.76 oz (135 g)",
+            "Grape-shaped gummy and package"
+          ],
+          "hook": "Big fruit. Little break.",
+          "worldLine": "PeelPal makes the peel part of the fun.",
+          "gallery": [
+            {
+              "src": "assets/v7/orchard-wide.webp",
+              "pack": "assets/v7/pp-grape.webp",
+              "caption": "Giant Grape / a little orchard escape",
+              "kind": "Original pack in an illustrated setting"
+            }
+          ],
+          "frontFrame": [
+            0.0990827191,
+            0.0,
+            0.81002457,
+            0.9855745342
+          ],
+          "backFrame": [
+            0.109375,
+            0.017578125,
+            0.7470703125,
+            0.9423828125
+          ],
+          "path": "/products/peelpal-giant-grape",
+          "brandId": "peel-pals",
+          "format": "Giant peelable gummy in a fruit-shaped pack",
+          "weight": "4.76 oz (135 g)",
+          "flavors": [],
+          "alt": "PeelPal Giant Grape front packaging",
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "pp-mixed",
+          "name": "Mixed Assortment",
+          "category": "Peelable gummy candy",
+          "front": "assets/v7/pp-mixed.webp",
+          "back": "assets/v7/source/PeelPals_MixedAssortment_Back.png",
+          "description": "Individually wrapped peelable gummies in mixed fruit shapes. Unwrap a little fruit, peel back the layers and enjoy.",
+          "details": "Individually wrapped peelable gummies in mixed fruit shapes. Unwrap a little fruit, peel back the layers and enjoy.",
+          "facts": [
+            "Peelable gummies in mixed fruit shapes",
+            "Individually wrapped treat-size packs",
+            "5 oz (142 g) pouch"
+          ],
+          "hook": "Big fruit. Little break.",
+          "worldLine": "PeelPal makes the peel part of the fun.",
+          "gallery": [
+            {
+              "src": "assets/v7/orchard-wide.webp",
+              "pack": "assets/v7/pp-mixed.webp",
+              "caption": "Mixed Assortment / a little orchard escape",
+              "kind": "Original pack in an illustrated setting"
+            }
+          ],
+          "frontFrame": [
+            0.1300956938,
+            0.0109250399,
+            0.7406060606,
+            0.9661881978
+          ],
+          "backFrame": [
+            0.1376953125,
+            0.0595703125,
+            0.6884765625,
+            0.8828125
+          ],
+          "path": "/products/peelpal-mixed-assortment",
+          "brandId": "peel-pals",
+          "format": "Individually wrapped peelable gummies in a pouch",
+          "weight": "5 oz (142 g)",
+          "flavors": [],
+          "alt": "PeelPal Mixed Assortment front packaging",
+          "flavorLabel": "Flavors"
+        }
+      ],
+      "intro": "Fruit-shaped gummies with a peelable outer layer. Take your time with Giant Peach, Mango or Grape, or unwrap the smaller fruit shapes in Mixed Assortment.",
+      "path": "/brands/peelpals",
+      "headline": "Big fruit. Little break.",
+      "description": "Fruit-shaped gummies with a peelable outer layer. Take your time with Giant Peach, Mango or Grape, or unwrap the smaller fruit shapes in Mixed Assortment.",
+      "logo": "assets/blend6/logo-peel.webp",
+      "logoFrame": [
+        0.01777783812565527,
+        0.09266369433979782,
+        0.9698766025998512,
+        0.8597166030189808
+      ]
+    },
+    {
+      "id": "candu",
+      "name": "Candu",
+      "theme": "candu",
+      "products": [
+        {
+          "id": "candu-kitty",
+          "name": "Kitty Paw",
+          "category": "Fruit gummies",
+          "front": "assets/art/mattes/candu-kitty-matte.webp",
+          "back": "assets/library/candu-kitty-back.webp",
+          "details": "Fruit-flavored gummies shaped like little kitty paws. A colorful cast from Candu’s small, wild world.",
+          "alt": "Candu Kitty Paw front packaging",
+          "hook": "Spotted.",
+          "description": "Fruit-flavored gummies shaped like little kitty paws. A colorful cast from Candu’s small, wild world.",
+          "facts": [
+            "Fruit-flavored gummy candy",
+            "Paw-shaped pieces",
+            "8 oz (227 g) pouch"
+          ],
+          "experience": "Pick a paw. Find your favorite.",
+          "worldLine": "Best observed up close.",
+          "gallery": [
+            {
+              "src": "assets/lifestyle-v4/candu.webp",
+              "caption": "Kitty Paw / in its world",
+              "kind": "Reference-led campaign image"
+            },
+            {
+              "src": "assets/lifestyle-v4/candu.webp",
+              "caption": "A closer look at the little paws.",
+              "kind": "Detail from the campaign image",
+              "detail": true
+            }
+          ],
+          "frontFrame": [
+            0.0623388582,
+            0.0718646409,
+            0.8762430939,
+            0.8597237569
+          ],
+          "backFrame": [
+            0.07458563535911603,
+            0.08149171270718232,
+            0.8499079189686924,
+            0.8432320441988951
+          ],
+          "path": "/products/candu-kitty-paw",
+          "brandId": "candu",
+          "format": "Paw-shaped gummies in a pouch",
+          "weight": "8 oz (227 g)",
+          "flavors": [
+            "Fruity flavors"
+          ],
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "candu-gators",
+          "name": "Gator Gummies",
+          "category": "Gator-shaped gummies",
+          "front": "assets/art/mattes/candu-gators-matte.webp",
+          "back": "assets/library/candu-gators-back.webp",
+          "details": "Colorful gummies shaped like little gators. Best observed up close, preferably within reach of the snack bowl.",
+          "alt": "Candu Gator Gummies front packaging",
+          "hook": "Caught one.",
+          "description": "Colorful gummies shaped like little gators. Best observed up close, preferably within reach of the snack bowl.",
+          "facts": [
+            "Gummy candy",
+            "Gator-shaped pieces",
+            "8 oz (227 g) pouch"
+          ],
+          "experience": "Spot one. Pick one. Enjoy.",
+          "worldLine": "Part of Candu's small, wild gummy world.",
+          "gallery": [
+            {
+              "src": "assets/world7/gator-spotted.webp",
+              "caption": "Gator Gummies / in its world",
+              "kind": "Reference-led campaign image"
+            },
+            {
+              "src": "assets/world7/gator-spotted.webp",
+              "caption": "Caught one at the edge of the plate.",
+              "kind": "Detail from the campaign image",
+              "detail": true
+            }
+          ],
+          "frontFrame": [
+            0.1003697749,
+            0.0,
+            0.8000643087,
+            0.9954782609
+          ],
+          "backFrame": [
+            0.154296875,
+            0.0830078125,
+            0.666015625,
+            0.8486328125
+          ],
+          "path": "/products/candu-gator-gummies",
+          "brandId": "candu",
+          "format": "Gator-shaped gummies in a pouch",
+          "weight": "8 oz (227 g)",
+          "flavors": [],
+          "flavorLabel": "Flavors"
+        },
+        {
+          "id": "candu-worms",
+          "name": "Sea Worms",
+          "category": "Sour then sweet gummy worms",
+          "front": "assets/v7/candu-worms.webp",
+          "back": "assets/v7/source/Candu_SeaWorms_Back.png",
+          "description": "A colorful tangle of soft, chewy gummy worms. Sour first, sweet after. Another little discovery from Candu’s gummy world.",
+          "facts": [
+            "Soft and chewy gummy worms",
+            "Sour then sweet",
+            "8 oz (227 g) pouch"
+          ],
+          "hook": "Found a few.",
+          "worldLine": "Gummy wildlife. Best observed up close.",
+          "gallery": [
+            {
+              "src": "assets/v7/candu-habitat.svg",
+              "pack": "assets/v7/candu-worms.webp",
+              "caption": "Sea Worms / found a few",
+              "kind": "Original pack in an illustrated setting"
+            }
+          ],
+          "frontFrame": [
+            0.1558213716,
+            0.0083094099,
+            0.6883572568,
+            0.9777990431
+          ],
+          "backFrame": [
+            0.1455078125,
+            0.0859375,
+            0.64453125,
+            0.8359375
+          ],
+          "path": "/products/candu-sea-worms",
+          "brandId": "candu",
+          "details": "A colorful tangle of soft, chewy gummy worms. Sour first, sweet after. Another little discovery from Candu’s gummy world.",
+          "format": "Sour gummy worms in a pouch",
+          "weight": "8 oz (227 g)",
+          "flavors": [],
+          "alt": "Candu Sea Worms front packaging",
+          "flavorLabel": "Flavors"
+        }
+      ],
+      "intro": "Kitty paws, gators and sea worms. Colorful gummies with different shapes and textures, from little fruit-flavored paws to sour-then-sweet worms.",
+      "path": "/brands/candu",
+      "headline": "Gummy wildlife.",
+      "description": "Kitty paws, gators and sea worms. Colorful gummies with different shapes and textures, from little fruit-flavored paws to sour-then-sweet worms.",
+      "logo": "assets/blend6/logo-candu.webp",
+      "logoFrame": [
+        0.02687257068894922,
+        0.19688540548699757,
+        0.9702690167875946,
+        0.6395996617796988
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "company": {
+    "name": "Hidden Supply",
+    "headline": "Candy should be fun.",
+    "identityLine": "Brand House · Los Angeles",
+    "signature": "Different worlds. One supply.",
+    "location": "Los Angeles",
+    "introduction": "We’re Hidden Supply, a Los Angeles candy company. We created Juice Bomb, Nauti Labs, Dirty Sips, PeelPal and Candu. Think juice-filled wax candy, peelable gummies and mystery marshmallow buns.",
+    "email": "hello@hiddensupply.co",
+    "catalogUrl": "https://drive.google.com/file/d/1przyDOnWu3neJo9q_pLiC4jGy9E9F9XK/view"
+  },
+  "pages": {
+    "wholesale": {
+      "path": "/wholesale",
+      "headline": "Make room for something unexpected.",
+      "introduction": "Stock Hidden Supply’s candy worlds in your shop. Explore novelty candy, mystery marshmallow buns, juice-filled wax candy, peelable gummies and more from our Los Angeles brand house."
+    },
+    "collaborations": {
+      "path": "/collaborations",
+      "headline": "Let’s make something cool.",
+      "introduction": "We make candy that gives people ideas. If you’re an artist, creator or brand with a different way of seeing our worlds, we’d like to hear it.",
+      "body": "A collaboration, a new product idea, or something we haven’t thought of yet. Show us what you’re thinking."
+    },
+    "about": {
+      "path": "/about",
+      "headline": "Different worlds. One supply.",
+      "introduction": "We’re Hidden Supply, a Los Angeles candy company. We created Juice Bomb, Nauti Labs, Dirty Sips, PeelPal and Candu. Think juice-filled wax candy, peelable gummies and mystery marshmallow buns."
+    }
+  }
+}
